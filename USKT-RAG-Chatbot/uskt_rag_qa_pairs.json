@@ -1,0 +1,207 @@
+{
+  "title": "University of Sialkot — RAG FAQ Question-Answer Dataset",
+  "institution": "University of Sialkot",
+  "abbreviation": "USKT",
+  "format": "question_answer_pairs",
+  "language": "en",
+  "pair_count": 28,
+  "source_note": "These pairs are based on the previously created starter knowledge base and its listed official URLs. They are not a complete crawl of the university website; verify time-sensitive details against current official pages.",
+  "data": [
+    {
+      "id": "uskt_faq_001",
+      "question": "Where is the University of Sialkot located?",
+      "answer": "The University of Sialkot is located at 1-KM Main Daska Road, Sialkot, Pakistan.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "contact"
+    },
+    {
+      "id": "uskt_faq_002",
+      "question": "What is the official website of the University of Sialkot?",
+      "answer": "The official website is https://www.uskt.edu.pk/.",
+      "source": "https://www.uskt.edu.pk/",
+      "category": "contact"
+    },
+    {
+      "id": "uskt_faq_003",
+      "question": "What is the contact email address of the University of Sialkot?",
+      "answer": "The university website lists info@uskt.edu.pk as its general contact email.",
+      "source": "https://www.uskt.edu.pk/",
+      "category": "contact"
+    },
+    {
+      "id": "uskt_faq_004",
+      "question": "What are the telephone numbers of the University of Sialkot?",
+      "answer": "The university website lists +92-523575518 and +92-523575520 as contact telephone numbers.",
+      "source": "https://www.uskt.edu.pk/",
+      "category": "contact"
+    },
+    {
+      "id": "uskt_faq_005",
+      "question": "What is the University of Sialkot?",
+      "answer": "The University of Sialkot (USKT) is a higher-education institution in Sialkot, Pakistan. Its website describes a focus on academic excellence, research, creativity, innovation, and professional development.",
+      "source": "https://www.uskt.edu.pk/About",
+      "category": "university_information"
+    },
+    {
+      "id": "uskt_faq_006",
+      "question": "When was the University of Sialkot chartered?",
+      "answer": "The university website states that USKT was chartered under the University of Sialkot Act (IX) of 2018.",
+      "source": "https://www.uskt.edu.pk/About",
+      "category": "university_information"
+    },
+    {
+      "id": "uskt_faq_007",
+      "question": "Which faculties does the University of Sialkot have?",
+      "answer": "The website lists the Faculty of Computing and Information Technology; Faculty of Engineering and Architecture; Faculty of Humanities and Social Sciences; Faculty of Law; Faculty of Management and Administrative Sciences; Faculty of Pharmacy and Allied Health Sciences; Faculty of Sciences; and Faculty of Textile and Fashion Designing.",
+      "source": "https://www.uskt.edu.pk/",
+      "category": "faculties"
+    },
+    {
+      "id": "uskt_faq_008",
+      "question": "Where can I find the complete list of academic programs?",
+      "answer": "Check the university's official program catalogue at https://uskt.edu.pk/Programs/All. Program availability can change, so verify the current intake on the official website.",
+      "source": "https://uskt.edu.pk/Programs/All",
+      "category": "programs"
+    },
+    {
+      "id": "uskt_faq_009",
+      "question": "What are some programs listed by the University of Sialkot?",
+      "answer": "Examples in the university catalogue include BBA, LLB, BS Computer Science, BS Artificial Intelligence, BS Data Science, BS Information Technology, BS Software Engineering, MS Computer Science, and PhD Computer Science. This is not a complete list; consult the official catalogue for current offerings.",
+      "source": "https://uskt.edu.pk/Programs/All",
+      "category": "programs"
+    },
+    {
+      "id": "uskt_faq_010",
+      "question": "How can I apply for admission to the University of Sialkot?",
+      "answer": "The university homepage describes an online process that includes creating an account in the admissions system (FAHAM), completing the application, paying the processing-fee challan, submitting documents for scrutiny, and paying the semester-fee challan. Follow the latest official instructions because procedures may change.",
+      "source": "https://www.uskt.edu.pk/",
+      "category": "admissions"
+    },
+    {
+      "id": "uskt_faq_011",
+      "question": "Where can I check admission eligibility and deadlines?",
+      "answer": "Check the official university website and program/admissions information. Eligibility, application deadlines, entry tests, and required documents may vary by program and intake; do not rely on an unverified general answer.",
+      "source": "https://www.uskt.edu.pk/",
+      "category": "admissions"
+    },
+    {
+      "id": "uskt_faq_012",
+      "question": "Where can I check the University of Sialkot fee structure?",
+      "answer": "Use the official fee structure page at https://www.uskt.edu.pk/FeeStructure and select the relevant program. Fees can change, and tuition may be separate from admission, registration, and other charges.",
+      "source": "https://www.uskt.edu.pk/FeeStructure",
+      "category": "fees"
+    },
+    {
+      "id": "uskt_faq_013",
+      "question": "Does the University of Sialkot offer scholarships?",
+      "answer": "The university FAQ lists merit-based, alumni, need-based, orphan-based, kinship-based, disability-based, and a special scholarship for the teaching community of Sialkot. Confirm current eligibility, award amounts, deadlines, and conditions with the official university.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "scholarships"
+    },
+    {
+      "id": "uskt_faq_014",
+      "question": "Does the University of Sialkot provide hostel facilities?",
+      "answer": "The university FAQ says hostel facilities are provided. Confirm current availability, charges, and application procedures with the university.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "facilities"
+    },
+    {
+      "id": "uskt_faq_015",
+      "question": "Does the University of Sialkot provide student transport?",
+      "answer": "The university FAQ says student transport is provided. Confirm current routes, timings, and fees with the transport office.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "facilities"
+    },
+    {
+      "id": "uskt_faq_016",
+      "question": "What facilities are available at the University of Sialkot?",
+      "answer": "The university facilities page lists a cafeteria, library, laboratories, transport, hostels, and a medical center. Check with the university for current hours, availability, and charges.",
+      "source": "https://uskt.edu.pk/Explore/Facilities",
+      "category": "facilities"
+    },
+    {
+      "id": "uskt_faq_017",
+      "question": "Does the University of Sialkot have a library?",
+      "answer": "Yes. The university FAQ describes a library with books across different subjects and fields.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "facilities"
+    },
+    {
+      "id": "uskt_faq_018",
+      "question": "What are the undergraduate class timings at USKT?",
+      "answer": "The university FAQ lists undergraduate class timings as 8:30 a.m. to 4:00 p.m. Actual schedules may vary by program and semester, so check the current timetable.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "academics"
+    },
+    {
+      "id": "uskt_faq_019",
+      "question": "What are the graduate class timings at USKT?",
+      "answer": "The university FAQ lists graduate classes on Saturday from 3:00 p.m. to 6:00 p.m. and Sunday from 9:00 a.m. to 5:00 p.m. Confirm the current schedule with the relevant program.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "academics"
+    },
+    {
+      "id": "uskt_faq_020",
+      "question": "What language are classes mostly taught in at USKT?",
+      "answer": "The university FAQ says classes are taught mostly in English.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "academics"
+    },
+    {
+      "id": "uskt_faq_021",
+      "question": "How often are major examinations held at USKT?",
+      "answer": "The university FAQ describes midterm examinations after approximately half of the semester and final examinations at the end. Check the current academic calendar for exact dates.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "examinations"
+    },
+    {
+      "id": "uskt_faq_022",
+      "question": "Can students transfer credit hours to the University of Sialkot?",
+      "answer": "The university FAQ says credit-hour transfer may be possible under university policy for students from HEC-recognized universities and institutes. Approval depends on the applicable policy and individual case.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "academics"
+    },
+    {
+      "id": "uskt_faq_023",
+      "question": "Are admission and registration fees refundable?",
+      "answer": "The university FAQ says admission and registration fees are non-refundable, while tuition refunds are handled according to the university's refund policy. Consult the current policy for the exact rules.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "fees"
+    },
+    {
+      "id": "uskt_faq_024",
+      "question": "Where can I find University of Sialkot policies?",
+      "answer": "The university publishes policy information at https://uskt.edu.pk/Explore/Policies. Check the document date and confirm that the policy is current before relying on it.",
+      "source": "https://uskt.edu.pk/Explore/Policies",
+      "category": "policies"
+    },
+    {
+      "id": "uskt_faq_025",
+      "question": "Where can I find university forms?",
+      "answer": "The university forms page is https://uskt.edu.pk/Form. The page includes forms such as a Need Based Scholarship Application Form; check the site for the current list.",
+      "source": "https://uskt.edu.pk/Form",
+      "category": "forms"
+    },
+    {
+      "id": "uskt_faq_026",
+      "question": "Can students or parents visit the campus?",
+      "answer": "The university FAQ says special arrangements can be made for students and parents to visit the campus. Contact the university to arrange a visit.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "campus"
+    },
+    {
+      "id": "uskt_faq_027",
+      "question": "Is the University of Sialkot recognized by HEC?",
+      "answer": "The university FAQ states that USKT is recognized by the Higher Education Commission (HEC). For program-specific accreditation or current regulatory status, verify with HEC and the relevant professional regulator.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "recognition"
+    },
+    {
+      "id": "uskt_faq_028",
+      "question": "Where can I find department or faculty contact information?",
+      "answer": "The university FAQ says faculty and staff email IDs are available on the university website. Visit the relevant faculty or department page for current contact details.",
+      "source": "https://www.uskt.edu.pk/Explore/FAQ",
+      "category": "contact"
+    }
+  ]
+}
